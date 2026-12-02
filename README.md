@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-=======
 # AWS Cloud Operations & Infrastructure Support Lab
 
 A hands-on, Terraform-first AWS operations lab with a **primary portfolio focus on Junior Cloud Support Engineer / Cloud Operations roles**, supported by foundational Cloud Engineer skills. The work covers Linux service operations, monitoring, incident investigation, IAM and network troubleshooting, data recovery, Terraform drift, and Git/GitHub-based change tracking in a small single-AZ environment.
@@ -253,4 +250,3 @@ Never commit Terraform state, plan files, credentials, private keys, session tok
 ## Status
 
 **P0–P8 implementation and all nine incident exercises: completed.** Documentation is prepared. **P9 cost/leftover cleanup: not yet verified in this record.**
->>>>>>> terraform-state
